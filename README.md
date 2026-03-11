@@ -17,7 +17,7 @@ This project implements an approach to learning interpretable reward functions f
 - **Curiosity-Driven Learning**: Inverse and forward dynamics models for representation learning
 - **Imitation Approaches**: 
   - BC for direct action prediction (baseline)
-  - IQL for interpretable reward extraction (advanced)
+  - IQL for interpretable reward extraction
 
 ## Architecture
 ```
